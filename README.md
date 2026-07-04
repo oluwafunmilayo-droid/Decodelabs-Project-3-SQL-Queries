@@ -98,6 +98,7 @@ Filtering transactions where Total Unit Price exceeded $500
 to identify high value purchases.
 
 **Result:** **817 out of 1,200 orders** exceeded $500, that is about **68% of all transactions**. 
+
 This indicates the majority of customers are making high value purchases.
 
 ![Orders Above $500](Orders%20Above%20%24500.jpg)
